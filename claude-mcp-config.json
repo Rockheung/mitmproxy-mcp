@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "mitmproxy": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory", "/Users/heungjun/rockheung/mitmproxy-mcp",
+        "mitmdump",
+        "-s", "src/mitmproxy_mcp/server.py",
+        "--listen-port", "8080",
+        "--set", "console_eventlog_verbosity=error"
+      ]
+    }
+  }
+}
